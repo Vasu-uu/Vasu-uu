@@ -1,65 +1,115 @@
-<img src="banner.gif" alt="Vasudev V: ML Engineer, Computer Vision, Agentic AI" width="100%">
+<div align="center">
 
-I build machine learning and computer vision systems, and I like taking them from a notebook to something people can actually use.
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · vasu-uu</sub></p>
+<h1>Vasudev V</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Kerala</sub></p>
+<p><a href="https://github.com/vasu-uu">GitHub</a> &nbsp;·&nbsp; <a href="https://vasu-uu.github.io/Portfolio/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/177861872?u=2b7ca2c47fc26038edad7e9e6f1542b7671aadbc&amp;v=4" width="180" alt="Vasudev V GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-[Portfolio](https://vasu-uu.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/vasudev-v-) · [Email](mailto:vasudev20057d@gmail.com) · [LeetCode](https://leetcode.com/u/RaQRG66LNK/)
+<h2>What teams can evaluate quickly</h2>
 
-## About
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · Python · TypeScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>55 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>804 contributions · 120 active days</p></td>
+</tr>
+</table>
 
-Final-year B.Tech CSE student at **Saintgits College of Engineering**, Kerala, specializing in AI/ML with a minor in AI for IoT. My work sits between applied machine learning, computer vision and agentic AI tooling. I've built face-recognition attendance software, a network intrusion classifier, and multi-agent assistants on LangGraph and Gemini. I care most about the unglamorous part: data cleaning, evaluation, and getting a model behind a working app.
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-## Now
+<h2>Proof at a glance</h2>
 
-<!-- [PLACEHOLDER] inferred from my most recently updated repos; edit to match what you are focused on -->
-- [truthlens](https://github.com/Vasu-uu/truthlens): deepfake and AI-fraud checker for images, voice notes and scam messages
-- [Duelscope](https://github.com/Vasu-uu/Duelscope): one-command benchmarking CLI to compare object detectors
-- [react-agent-studio](https://github.com/Vasu-uu/react-agent-studio): a ReAct agent on LangGraph and Gemini with a chat UI
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>55</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>804</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>10</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-## Projects
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vasu-uu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177861872%3Fu%3D2b7ca2c47fc26038edad7e9e6f1542b7671aadbc%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=vasu-uu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177861872%3Fu%3D2b7ca2c47fc26038edad7e9e6f1542b7671aadbc%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Vasudev V GitHub proof metrics" />
+</picture>
+</p>
 
-| Project | What it does | Built with |
-|:--|:--|:--|
-| [TRACE Attendance System](https://github.com/Vasu-uu/TRACE-Attendance-System) | Face-recognition attendance that checks who is actually in the room, to stop proxy attendance | YOLOv8, FaceNet, OpenCV, Flask, MySQL |
-| [PathMentor](https://github.com/Vasu-uu/PathMentor) | Multi-agent assistant that writes personalized study plans and explanations | LangGraph, Gemini API, Flask |
-| [Network-Threat-Analyzer](https://github.com/Vasu-uu/Network-Threat-Analyzer) | Flags malicious network traffic: **93% accuracy, 0.93 F1** on UNSW-NB15 | Random Forest, scikit-learn |
-| [Heart-Failure-Prediction](https://github.com/Vasu-uu/Heart-Failure-Prediction) | Estimates heart failure risk from clinical inputs (**83.33% accuracy**) | scikit-learn, Flask |
-| [Crop-Recommendation-System](https://github.com/Vasu-uu/Crop-Recommendation-System) | Suggests the best crop for a farmer's soil and climate conditions | scikit-learn, Flask |
-| [Complaint-Management-System](https://github.com/Vasu-uu/Complaint-Management-System) | Submit and track complaints, with an admin dashboard for the full lifecycle | Node.js, Express, MySQL |
+<h2>Selected work</h2>
 
-More on my [repositories page](https://github.com/Vasu-uu?tab=repositories).
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vasu-uu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177861872%3Fu%3D2b7ca2c47fc26038edad7e9e6f1542b7671aadbc%26v%3D4&repos=vasu-uu%2FPrecedent%2Cvasu-uu%2FGroundwork%2Cvasu-uu%2Ftruthlens%2Cvasu-uu%2FActionLoop&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=vasu-uu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177861872%3Fu%3D2b7ca2c47fc26038edad7e9e6f1542b7671aadbc%26v%3D4&repos=vasu-uu%2FPrecedent%2Cvasu-uu%2FGroundwork%2Cvasu-uu%2Ftruthlens%2Cvasu-uu%2FActionLoop&v=recruiter-projects-1&mode=dark" width="100%" alt="Vasudev V selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Vasu-uu/Precedent">Precedent</a></h3>
+<p>Forge app for Jira and Confluence that keeps a decision log, answers &quot;why did we do it this way?&quot; with cited sources, and flags new work that contradi</p>
+<p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/Vasu-uu/Precedent">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-## Stack
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Vasu-uu/Groundwork">Groundwork</a></h3><p>Groundwork: an evidence-first AI agent that turns customer interview transcripts into pain-point clusters and hypothesis verdicts, with verbatim quote</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Vasu-uu/truthlens">truthlens</a></h3><p>Deepfake and AI-fraud shield. Checks images, voice notes and scam messages for AI manipulation, then returns a risk score with the exact signals behin</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Vasu-uu/ActionLoop">ActionLoop</a></h3><p>Turn any meeting into owners, deadlines, a task board and follow-up emails in under a minute.</p><p><sub>Python · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-| | |
-|:--|:--|
-| **Languages** | Python, C, SQL, JavaScript, HTML |
-| **ML and vision** | YOLOv8, FaceNet / ArcFace, OpenCV, scikit-learn, PyTorch |
-| **Agents** | LangGraph, Gemini API |
-| **Backend** | Flask, Node.js, MySQL |
-| **Tools** | Git, GitHub, VS Code |
+<h2>Technical toolkit</h2>
 
-## Experience
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=vasu-uu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177861872%3Fu%3D2b7ca2c47fc26038edad7e9e6f1542b7671aadbc%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=vasu-uu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177861872%3Fu%3D2b7ca2c47fc26038edad7e9e6f1542b7671aadbc%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Vasudev V technology stack" />
+</picture>
+</p>
 
-| When | Role | What I did |
-|:--|:--|:--|
-| Feb – Apr 2026 | **AI Intern**, Infosys Springboard (remote) | Annotated an image dataset, trained and evaluated a YOLOv8m detector, and validated it on unseen real-world data |
-| May – Jul 2025 | **Industrial trainee**, Intel Unnati (remote) | Built a Random Forest intrusion detector on UNSW-NB15 (93% accuracy, 0.93 F1) with a Flask dashboard |
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>45% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>23% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>12% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>9% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>7% of public code</sub></td>
+</tr>
+</table>
 
-Leadership: Technical Lead, Saintgits Blockchain Club · PR Lead, AURA (Saintgits AI club)
+<h2>Consistency signal</h2>
 
-## Certifications and achievements
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vasu-uu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177861872%3Fu%3D2b7ca2c47fc26038edad7e9e6f1542b7671aadbc%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=vasu-uu&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F177861872%3Fu%3D2b7ca2c47fc26038edad7e9e6f1542b7671aadbc%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Vasudev V contribution activity" />
+</picture>
+</p>
 
-- Oracle Cloud Infrastructure 2025 AI Foundations Associate <!-- [confirm current] -->
-- Applied Generative AI, Infosys Springboard
-- Claude Code in Action, Anthropic
-- HackerRank: Python (5-star), SQL (3-star)
-- 95+ problems solved on LeetCode
+<hr />
 
-## Activity
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/vasu-uu">GitHub</a><br /><a href="https://vasu-uu.github.io/Portfolio/">Website</a></td>
+</tr>
+</table>
 
-<!-- Generated daily by .github/workflows/profile-3d.yml (static SVG in profile-3d-contrib/, so it always loads). -->
-<img src="profile-3d-contrib/profile-green.svg" alt="3D contribution calendar for Vasu-uu" width="100%">
-
-## Contact
-
-The quickest way to reach me is [email](mailto:vasudev20057d@gmail.com) or [LinkedIn](https://linkedin.com/in/vasudev-v-). I'm always happy to talk about ML, computer vision or agents.
+<p align="center"><sub>Vasudev V · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
